@@ -4,9 +4,11 @@
 
 1. 
 
-* https://www.site.com/en-us/about
+* https://www.site.com/en-ca/about.html
 * https://www.site.com/de-de/
-* https://www.site.com/en-us/software
-* https://www.site.com/en-us
+* https://www.site.com/en-ca/software.html
+* https://www.site.com/en-ca/company/overview.html
+* https://www.site.com/en-de/events/overview.html
+
 
 ## Options
